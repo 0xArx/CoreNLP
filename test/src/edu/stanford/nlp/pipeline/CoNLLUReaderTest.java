@@ -419,6 +419,8 @@ public class CoNLLUReaderTest {
                  sentences.get(0).get(CoreAnnotations.CommentsAnnotation.class));
     assertEquals(java.util.Arrays.asList("# sent_id = 2", "# text = Adiós."),
                  sentences.get(1).get(CoreAnnotations.CommentsAnnotation.class));
+    assertEquals("1", sentences.get(0).get(CoreAnnotations.SentenceIDAnnotation.class));
+    assertEquals("2", sentences.get(1).get(CoreAnnotations.SentenceIDAnnotation.class));
   }
 
   // ------------------------------------------------------------------

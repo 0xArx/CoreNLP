@@ -1214,6 +1214,9 @@ public class CoNLLUReader {
     }
 
     sentenceCoreMap.set(CoreAnnotations.CommentsAnnotation.class, sentence.comments);
+    if (sentence.sentenceData.get("sent_id") != null) {
+      sentenceCoreMap.set(CoreAnnotations.SentenceIDAnnotation.class, sentence.sentenceData.get("sent_id"));
+    }
     return sentenceCoreMap;
   }
 
